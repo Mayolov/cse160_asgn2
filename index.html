@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>3D Camel</title>
+</head>
+<body>
+  <canvas id="webgl" width="400" height="400" style="border:1px solid black"></canvas>
+  <div id="fps">FPS: 0</div>
+  <br>
+  <button id="animBtn">Animation ON/OFF</button>
+  <br><br>
+  Camera: <input type="range" id="camAngle" min="-180" max="180" value="0"><br>
+  Front Leg Upper: <input type="range" id="flUpper" min="-45" max="45" value="0"><br>
+  Front Leg Lower: <input type="range" id="flLower" min="-45" max="45" value="0"><br>
+  Front Leg Hoof: <input type="range" id="flHoof" min="-30" max="30" value="0"><br>
+  Neck: <input type="range" id="neck" min="-30" max="30" value="0"><br>
+  Head: <input type="range" id="head" min="-30" max="30" value="0"><br>
+  <br>
+  <small>Drag canvas to rotate. Shift+click to poke.</small>
+  <script src="lib/webgl-utils.js"></script>
+  <script src="lib/webgl-debug.js"></script>
+  <script src="lib/cuon-utils.js"></script>
+  <script src="lib/cuon-matrix.js"></script>
+  <script src="camel.js"></script>
+</body>
+</html>
